@@ -1,0 +1,8 @@
+body { margin: 0; font-family: system-ui, "Segoe UI", Tahoma, sans-serif; line-height: 1.7; color: #1b2540; background: #f6f8fb; }
+main { max-width: 720px; margin: 0 auto; padding: 24px 20px 56px; }
+h1 { line-height: 1.3; font-size: 1.7rem; }
+h2 { font-size: 1.15rem; margin-top: 1.6em; }
+a { color: #0a6fb8; }
+section + section { border-top: 2px solid #dde3ee; margin-top: 48px; padding-top: 16px; }
+.home { text-align: center; padding-top: 56px; }
+.home img { border-radius: 32px; }
